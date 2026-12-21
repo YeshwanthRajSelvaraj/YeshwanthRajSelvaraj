@@ -2,11 +2,11 @@
 
 I build software that makes automated decisions easier to inspect, from ranking a social feed to tracing how a compiler transforms code. My background is in computer science and engineering with a specialization in cybersecurity. I'm interested in **software engineering, ML systems and cloud infrastructure**.
 
-[Portfolio](https://yeshwanth-portfolio-nextjs.vercel.app/) Â· [LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248) Â· [Credentials](https://www.credly.com/users/yeshwanth-raj-selvaraj)
+[Portfolio](https://yeshwanth-portfolio-nextjs.vercel.app/) &middot; [LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248) &middot; [Credentials](https://www.credly.com/users/yeshwanth-raj-selvaraj)
 
-## Featured project Â· Feed Ranker
+## Featured project &middot; Feed Ranker
 
-**[Try the live demo](https://yeshwanthrajselvaraj.github.io/feed-ranker/)** Â· [Rust source](https://github.com/YeshwanthRajSelvaraj/feed-ranker/tree/main/src) Â· [Architecture and benchmarks](https://github.com/YeshwanthRajSelvaraj/feed-ranker#architecture)
+**[Try the live demo](https://yeshwanthrajselvaraj.github.io/feed-ranker/)** &middot; [Rust source](https://github.com/YeshwanthRajSelvaraj/feed-ranker/tree/main/src) &middot; [Architecture and benchmarks](https://github.com/YeshwanthRajSelvaraj/feed-ranker#architecture)
 
 What makes one post outrank another? I built a two-pass recommendation engine in Rust that retrieves candidates from a social graph, trending posts and shared interests. Each result shows how engagement, freshness, network distance and a low-dwell penalty affect its score.
 
