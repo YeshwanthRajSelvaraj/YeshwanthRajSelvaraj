@@ -1,19 +1,25 @@
 # Yeshwanth Raj Selvaraj
 
-I build software that makes automated decisions easier to inspect, from ranking a social feed to tracing how a compiler transforms code. My background is in computer science and engineering with a specialization in cybersecurity. I'm interested in **software engineering, ML systems and cloud infrastructure**.
+I build distributed services, search engines and ML infrastructure in Rust, Go, Java and Python. My background is in computer science and engineering with a specialization in cybersecurity.
 
-[Portfolio](https://yeshwanth-portfolio-nextjs.vercel.app/) &middot; [LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248) &middot; [Credentials](https://www.credly.com/users/yeshwanth-raj-selvaraj)
+[Portfolio](https://yeshwanth-portfolio-nextjs.vercel.app/#projects) &middot; [LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248) &middot; [Credentials](https://www.credly.com/users/yeshwanth-raj-selvaraj)
 
-## Featured project &middot; Feed Ranker
+## Six systems you can try
 
-**[Try the live demo](https://yeshwanthrajselvaraj.github.io/feed-ranker/)** &middot; [Rust source](https://github.com/YeshwanthRajSelvaraj/feed-ranker/tree/main/src) &middot; [Architecture and benchmarks](https://github.com/YeshwanthRajSelvaraj/feed-ranker#architecture)
+**Start with [ShardKV](https://yeshwanthrajselvaraj.github.io/shardkv/)** to see a stale replica recover after an outage, or [VectorCore](https://yeshwanthrajselvaraj.github.io/vectorcore/) to compare approximate search against an exact scan.
 
-What makes one post outrank another? I built a two-pass recommendation engine in Rust that retrieves candidates from a social graph, trending posts and shared interests. Each result shows how engagement, freshness, network distance and a low-dwell penalty affect its score.
+Each project name links to the source. The measurements below come from local experiments. Follow the benchmark links for workloads, limitations and reproduction steps.
 
-- **Explore the tradeoff.** Raise the Active weight from 0.60 to 2.00. Post #443 moves ahead of #27. Expand both rows to see which signals changed the order.
-- **Reproduce the benchmark.** With 50,000 synthetic posts, the engine scored 23,344 candidates. The complete CLI run took a median of **183 ms** across 30 local runs, including startup and data generation. [Benchmark script](https://github.com/YeshwanthRajSelvaraj/feed-ranker/blob/main/benchmark.py)
+| Project | What I measured | Explore |
+| --- | --- | --- |
+| [**Feed Ranker**](https://github.com/YeshwanthRajSelvaraj/feed-ranker)<br>Rust | **183 ms** &middot; Median CLI runtime over 30 runs, including data generation. The ranker scored 23,344 candidates from 50,000 synthetic posts. | [Demo](https://yeshwanthrajselvaraj.github.io/feed-ranker/) &middot; [Benchmark](https://github.com/YeshwanthRajSelvaraj/feed-ranker#benchmarks) |
+| [**ShardKV**](https://github.com/YeshwanthRajSelvaraj/shardkv)<br>Go / gRPC | **7.87 µs** &middot; Median replicated write across three in-memory benchmark runs. Network and disk time are excluded. | [Demo](https://yeshwanthrajselvaraj.github.io/shardkv/) &middot; [Benchmark](https://github.com/YeshwanthRajSelvaraj/shardkv#benchmarks) |
+| [**StreamForge**](https://github.com/YeshwanthRajSelvaraj/streamforge)<br>Java / Kafka / Redis | **8 replays skipped** &middot; After a consumer restart, Redis counted 1,000 updates from 1,008 deliveries. The median duplicate check took 586 µs over loopback. | [Demo](https://yeshwanthrajselvaraj.github.io/streamforge/) &middot; [Benchmark](https://github.com/YeshwanthRajSelvaraj/streamforge#recovery-test-and-benchmark) |
+| [**VectorCore**](https://github.com/YeshwanthRajSelvaraj/vectorcore)<br>Rust / WebAssembly | **94.5% recall@10** &middot; Across 200 queries on 10,000 synthetic vectors, median search time was 222 µs at beam width 80 versus 672 µs for an exact scan. | [Demo](https://yeshwanthrajselvaraj.github.io/vectorcore/) &middot; [Benchmark](https://github.com/YeshwanthRajSelvaraj/vectorcore#measurements) |
+| [**EdgePilot**](https://github.com/YeshwanthRajSelvaraj/edgepilot)<br>Go / Python / Kubernetes | **18.31 ms** &middot; Median planning time for 1,000 synthetic jobs on 500 nodes across three runs. Snapshot parsing is excluded. | [Demo](https://yeshwanthrajselvaraj.github.io/edgepilot/) &middot; [Benchmark](https://github.com/YeshwanthRajSelvaraj/edgepilot#benchmark) |
+| [**ModelServe**](https://github.com/YeshwanthRajSelvaraj/modelserve)<br>Python / FastAPI / ONNX | **961.6 requests/s** &middot; At eight requests per wave, a batch limit of four beat 504 requests/s for individual calls in a local ASGI test without network traffic. | [Demo](https://yeshwanthrajselvaraj.github.io/modelserve/) &middot; [Benchmark](https://github.com/YeshwanthRajSelvaraj/modelserve#benchmark) |
 
-## Selected projects
+## More projects
 
 | Project | Engineering focus | Explore |
 | --- | --- | --- |
