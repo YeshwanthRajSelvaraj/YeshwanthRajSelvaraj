@@ -1,32 +1,38 @@
 # Yeshwanth Raj Selvaraj
 
-I build distributed services, search engines and ML infrastructure in Rust, Go, Java and Python. My background is in computer science and engineering with a specialization in cybersecurity.
+**Software engineer focused on distributed systems, search and ML infrastructure.**
 
-[Portfolio](https://yeshwanth-portfolio-nextjs.vercel.app/#projects) &middot; [LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248) &middot; [Credentials](https://www.credly.com/users/yeshwanth-raj-selvaraj)
+I build services in Go, Rust, Java and Python. My background is in computer science and engineering with a specialization in cybersecurity. I’m interested in how systems behave when a replica falls behind, a consumer restarts or traffic arrives in bursts.
 
-## Six systems you can try
+[Portfolio](https://yeshwanth-portfolio-nextjs.vercel.app/#projects) · [LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248) · [Credentials](https://www.credly.com/users/yeshwanth-raj-selvaraj)
 
-**Start with [ShardKV](https://yeshwanthrajselvaraj.github.io/shardkv/)** to see a stale replica recover after an outage, or [VectorCore](https://yeshwanthrajselvaraj.github.io/vectorcore/) to compare approximate search against an exact scan.
+## Try a replica failure in 30 seconds
 
-Each project name links to the source. The measurements below come from local experiments. Follow the benchmark links for workloads, limitations and reproduction steps.
+In [**ShardKV’s browser demo**](https://yeshwanthrajselvaraj.github.io/shardkv/), take one green replica offline. Change the value and press **PUT**. The other two replicas acknowledge the write. Bring the missing replica back and press **GET** to watch the read repair its stale copy.
 
-| Project | What I measured | Explore |
+[Read the Go implementation](https://github.com/YeshwanthRajSelvaraj/shardkv) · [Inspect the failure tests](https://github.com/YeshwanthRajSelvaraj/shardkv/blob/HEAD/smoke.py)
+
+## Selected engineering projects
+
+Each project links to its source. The results come from local experiments. Follow a result to see the workload and how to reproduce it.
+
+| Project | Try the demo | Measured result |
 | --- | --- | --- |
-| [**Feed Ranker**](https://github.com/YeshwanthRajSelvaraj/feed-ranker)<br>Rust | **183 ms** &middot; Median CLI runtime over 30 runs, including data generation. The ranker scored 23,344 candidates from 50,000 synthetic posts. | [Demo](https://yeshwanthrajselvaraj.github.io/feed-ranker/) &middot; [Benchmark](https://github.com/YeshwanthRajSelvaraj/feed-ranker#benchmarks) |
-| [**ShardKV**](https://github.com/YeshwanthRajSelvaraj/shardkv)<br>Go / gRPC | **7.87 µs** &middot; Median replicated write across three in-memory benchmark runs. Network and disk time are excluded. | [Demo](https://yeshwanthrajselvaraj.github.io/shardkv/) &middot; [Benchmark](https://github.com/YeshwanthRajSelvaraj/shardkv#benchmarks) |
-| [**StreamForge**](https://github.com/YeshwanthRajSelvaraj/streamforge)<br>Java / Kafka / Redis | **8 replays skipped** &middot; After a consumer restart, Redis counted 1,000 updates from 1,008 deliveries. The median duplicate check took 586 µs over loopback. | [Demo](https://yeshwanthrajselvaraj.github.io/streamforge/) &middot; [Benchmark](https://github.com/YeshwanthRajSelvaraj/streamforge#recovery-test-and-benchmark) |
-| [**VectorCore**](https://github.com/YeshwanthRajSelvaraj/vectorcore)<br>Rust / WebAssembly | **94.5% recall@10** &middot; Across 200 queries on 10,000 synthetic vectors, median search time was 222 µs at beam width 80 versus 672 µs for an exact scan. | [Demo](https://yeshwanthrajselvaraj.github.io/vectorcore/) &middot; [Benchmark](https://github.com/YeshwanthRajSelvaraj/vectorcore#measurements) |
-| [**EdgePilot**](https://github.com/YeshwanthRajSelvaraj/edgepilot)<br>Go / Python / Kubernetes | **18.31 ms** &middot; Median planning time for 1,000 synthetic jobs on 500 nodes across three runs. Snapshot parsing is excluded. | [Demo](https://yeshwanthrajselvaraj.github.io/edgepilot/) &middot; [Benchmark](https://github.com/YeshwanthRajSelvaraj/edgepilot#benchmark) |
-| [**ModelServe**](https://github.com/YeshwanthRajSelvaraj/modelserve)<br>Python / FastAPI / ONNX | **961.6 requests/s** &middot; At eight requests per wave, a batch limit of four beat 504 requests/s for individual calls in a local ASGI test without network traffic. | [Demo](https://yeshwanthrajselvaraj.github.io/modelserve/) &middot; [Benchmark](https://github.com/YeshwanthRajSelvaraj/modelserve#benchmark) |
+| [**ShardKV**](https://github.com/YeshwanthRajSelvaraj/shardkv) · Go, gRPC | [Lose a replica](https://yeshwanthrajselvaraj.github.io/shardkv/) and test when writes can still succeed. | [7.87 µs per replicated write](https://github.com/YeshwanthRajSelvaraj/shardkv#benchmarks), median of three in-memory runs excluding network and disk. |
+| [**StreamForge**](https://github.com/YeshwanthRajSelvaraj/streamforge) · Java, Kafka, Redis | [Replay a consumer crash](https://yeshwanthrajselvaraj.github.io/streamforge/) between a Redis update and a Kafka offset commit. | [1,000 updates from 1,008 deliveries](https://github.com/YeshwanthRajSelvaraj/streamforge#recovery-test-and-benchmark). The worker skipped all eight duplicates. |
+| [**VectorCore**](https://github.com/YeshwanthRajSelvaraj/vectorcore) · Rust, WebAssembly | [Widen the search beam](https://yeshwanthrajselvaraj.github.io/vectorcore/) and see which neighbors the graph misses. | [94.5% recall@10](https://github.com/YeshwanthRajSelvaraj/vectorcore#measurements) across 200 queries on 10,000 synthetic vectors. Median search took 222 µs versus 672 µs for an exact scan. |
+| [**Feed Ranker**](https://github.com/YeshwanthRajSelvaraj/feed-ranker) · Rust | [Change the ranking weights](https://yeshwanthrajselvaraj.github.io/feed-ranker/) and inspect why two posts swap places. | [183 ms median CLI runtime](https://github.com/YeshwanthRajSelvaraj/feed-ranker#benchmarks) over 30 runs, including generation of 50,000 posts and scoring of 23,344 candidates. |
+| [**ModelServe**](https://github.com/YeshwanthRajSelvaraj/modelserve) · Python, FastAPI, ONNX | [Compare batch sizes](https://yeshwanthrajselvaraj.github.io/modelserve/) under steady and bursty traffic. | [962 vs. 504 requests/s](https://github.com/YeshwanthRajSelvaraj/modelserve#benchmark) with batch limits of four and one, respectively, in waves of eight. The ASGI test excludes network time. |
+| [**EdgePilot**](https://github.com/YeshwanthRajSelvaraj/edgepilot) · Go, Python, Kubernetes | [Switch placement policies](https://yeshwanthrajselvaraj.github.io/edgepilot/) to compare cost and latency when a node goes offline. | [18.31 ms median planning time](https://github.com/YeshwanthRajSelvaraj/edgepilot#benchmark) for 1,000 synthetic jobs on 500 nodes, excluding snapshot parsing. |
 
-## More projects
+## When does batching help?
 
-| Project | Engineering focus | Explore |
-| --- | --- | --- |
-| [LexiCore](https://github.com/YeshwanthRajSelvaraj/lexicore-compiler-atcd) | A C++ compiler with a dashboard for following source code through parsing, type checking, optimization and assembly generation. | [Optimizer](https://github.com/YeshwanthRajSelvaraj/lexicore-compiler-atcd/blob/HEAD/optimizer.cpp) |
-| [AgroVision AI](https://github.com/YeshwanthRajSelvaraj/AgroVision-AI) | An Android app that classifies leaf images across 39 crop and disease classes using TensorFlow Lite. Inference runs offline on the device. | [App demo](https://github.com/YeshwanthRajSelvaraj/AgroVision-AI/blob/HEAD/usage/usage.gif) |
-| [Cloud IAM Forensics](https://github.com/YeshwanthRajSelvaraj/cloud-iam-forensics-framework-cyberforensic) | A Python framework that normalizes cloud access logs and visualizes identities, permissions and activity timelines for incident review. | [Analysis modules](https://github.com/YeshwanthRajSelvaraj/cloud-iam-forensics-framework-cyberforensic/tree/HEAD/modules) |
+In [ModelServe’s nine local experiments](https://github.com/YeshwanthRajSelvaraj/modelserve/blob/HEAD/docs/results.json), batching nearly doubled throughput for bursts of eight requests. With one request at a time, throughput fell from **666 to 63 requests/s** because the service waited for more inputs. That’s why I test both arrival patterns when choosing a batch size.
 
-## Get in touch
+## More of my work
 
-For software engineering, applied ML or cloud infrastructure opportunities, [connect with me on LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248).
+- [LexiCore](https://github.com/YeshwanthRajSelvaraj/lexicore-compiler-atcd) — Trace a program from parsing through optimization to assembly in a C++ compiler.
+- [AgroVision AI](https://github.com/YeshwanthRajSelvaraj/AgroVision-AI) — Classify leaf images offline on Android across 39 crop and disease classes with TensorFlow Lite.
+- [Cloud IAM Forensics](https://github.com/YeshwanthRajSelvaraj/cloud-iam-forensics-framework-cyberforensic) — Explore identities, permissions and activity timelines from cloud access logs.
+
+I’m interested in backend, infrastructure and applied ML engineering roles. [Connect with me on LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248).
