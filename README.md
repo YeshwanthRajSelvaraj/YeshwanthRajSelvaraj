@@ -2,7 +2,7 @@
 
 **Ex-Zepto Cloud Security Research Engineer · Distributed & ML Systems · Applied AI & AppSec**
 
-I build fault-tolerant distributed systems, cloud security automation, and applied ML pipelines across **Go, Rust, Python, Java, C++, and Kotlin/Android**. Currently in the 7th semester of B.Tech CSE (Cyber Security) at Amrita Vishwa Vidyapeetham, Chennai.
+I build fault-tolerant distributed systems, cloud security automation, and applied ML pipelines across **Go, Rust, Python, Java, C++, and Kotlin/Android**. Currently in the 8th semester of B.Tech CSE (Cyber Security) at Amrita Vishwa Vidyapeetham, Chennai.
 
 [Portfolio](https://yeshwanth-portfolio-nextjs.vercel.app/) &middot; [LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248) &middot; [Credly](https://www.credly.com/users/yeshwanth-raj-selvaraj) &middot; [LeetCode](https://leetcode.com/u/YeshwanthRaj/) &middot; [Interactive Browser Labs](https://yeshwanthrajselvaraj.github.io/mockdock/labs/)
 
