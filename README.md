@@ -2,9 +2,28 @@
 
 **Software engineer focused on distributed systems, search and ML infrastructure.**
 
-I build services in Go, Rust, Java and Python. My background is in computer science and engineering with a specialization in cybersecurity. I’m interested in how systems behave when a replica falls behind, a consumer restarts or traffic arrives in bursts.
+I build open-source developer tools and backend services in Go, Rust, Python, Java and TypeScript. My background is in computer science and engineering with a specialization in cybersecurity. I’m interested in how systems behave when a replica falls behind, a consumer restarts or traffic arrives in bursts.
 
 [Portfolio](https://yeshwanth-portfolio-nextjs.vercel.app/#projects) · [LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248) · [Credentials](https://www.credly.com/users/yeshwanth-raj-selvaraj)
+
+## Open-source developer tools
+
+[**Browse all eight demos**](https://yeshwanthrajselvaraj.github.io/mockdock/labs/) or start with [QueueLab](https://yeshwanthrajselvaraj.github.io/mockdock/queuelab/). Advance one tick during an outage, restore the workers and watch the delayed messages rejoin the queue.
+
+Project names open the source. Each benchmark links to its methodology and raw results. Times are local medians across three runs for the Go tools and five for the others.
+
+| Project | What it does | Benchmark | Try it |
+| --- | --- | --- | --- |
+| [**MockDock**](https://github.com/YeshwanthRajSelvaraj/mockdock)<br>Go · WebAssembly | Serve mock responses from OpenAPI examples. | [235 ns](https://github.com/YeshwanthRajSelvaraj/mockdock#benchmarks) for one lookup in a two-route table, excluding HTTP | [Demo](https://yeshwanthrajselvaraj.github.io/mockdock/) · [ZIP](https://github.com/YeshwanthRajSelvaraj/mockdock/archive/refs/tags/v0.1.0.zip) · [Release](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/v0.1.0) |
+| [**LogLens**](https://github.com/YeshwanthRajSelvaraj/loglens)<br>Rust · WebAssembly | Search logs locally and compare error counts. | [43.1 ms](https://github.com/YeshwanthRajSelvaraj/loglens#benchmarks) for 200,000 in-memory lines with 50,000 matches | [Demo](https://yeshwanthrajselvaraj.github.io/loglens/) · [ZIP](https://github.com/YeshwanthRajSelvaraj/loglens/archive/refs/tags/v0.1.0.zip) · [Release](https://github.com/YeshwanthRajSelvaraj/loglens/releases/tag/v0.1.0) |
+| [**EnvCheck**](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/envcheck)<br>Go · WebAssembly | Catch missing or empty configuration keys before deployment. | [6.88 ms](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/envcheck#benchmarks) to parse and compare two 1,000-key inputs | [Demo](https://yeshwanthrajselvaraj.github.io/mockdock/envcheck/) · [ZIP](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/download/envcheck-v0.1.0/envcheck-v0.1.0.zip) · [Release](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/envcheck-v0.1.0) |
+| [**QueryScope**](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/queryscope)<br>Python · React | Spot row-estimate errors in PostgreSQL execution plans. | [933 ms](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/queryscope#benchmarks) for 100 passes over a 1,000-node plan in Python | [Demo](https://yeshwanthrajselvaraj.github.io/mockdock/queryscope/) · [ZIP](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/download/queryscope-v0.1.0/queryscope-v0.1.0.zip) · [Release](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/queryscope-v0.1.0) |
+| [**FileTwin**](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/filetwin)<br>Rust | Find byte-identical files without deleting anything. | [45.5 ms](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/filetwin#benchmarks) to scan 200 files and identify 100 duplicate pairs | [Demo](https://yeshwanthrajselvaraj.github.io/mockdock/filetwin/) · [ZIP](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/download/filetwin-v0.1.0/filetwin-v0.1.0.zip) · [Release](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/filetwin-v0.1.0) |
+| [**StatusLite**](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/statuslite)<br>Go · SQLite | Monitor HTTP uptime across restarts. The demo simulates an outage. | [528 µs](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/statuslite#benchmarks) to summarize 100 in-memory SQLite records | [Demo](https://yeshwanthrajselvaraj.github.io/mockdock/statuslite/) · [ZIP](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/download/statuslite-v0.1.0/statuslite-v0.1.0.zip) · [Release](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/statuslite-v0.1.0) |
+| [**DataClean**](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/dataclean)<br>Python · DuckDB | Validate CSV rows, trim spaces and remove duplicates. | [629 ms](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/dataclean#benchmarks) to read 100,000 rows and write 50,000 unique rows | [Demo](https://yeshwanthrajselvaraj.github.io/mockdock/dataclean/) · [ZIP](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/download/dataclean-v0.1.0/dataclean-v0.1.0.zip) · [Release](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/dataclean-v0.1.0) |
+| [**QueueLab**](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/queuelab)<br>TypeScript | Simulate worker failures, retries and dead letters. | [45.9 ms](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/queuelab#benchmarks) to simulate 100,000 deliveries and 20,000 retries | [Demo](https://yeshwanthrajselvaraj.github.io/mockdock/queuelab/) · [ZIP](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/download/queuelab-v0.1.0/queuelab-v0.1.0.zip) · [Release](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/queuelab-v0.1.0) |
+
+All eight tools are MIT licensed. ZIP links download the source for v0.1.0. EnvCheck through QueueLab each have a separate branch in the MockDock repository.
 
 ## Try a replica failure in 30 seconds
 
@@ -12,7 +31,7 @@ In [**ShardKV’s browser demo**](https://yeshwanthrajselvaraj.github.io/shardkv
 
 [Read the Go implementation](https://github.com/YeshwanthRajSelvaraj/shardkv) · [Inspect the failure tests](https://github.com/YeshwanthRajSelvaraj/shardkv/blob/HEAD/smoke.py)
 
-## Selected engineering projects
+## Distributed systems, search and ML infrastructure
 
 Each project links to its source. The results come from local experiments. Follow a result to see the workload and how to reproduce it.
 
