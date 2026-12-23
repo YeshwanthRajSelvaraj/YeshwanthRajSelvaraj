@@ -1,14 +1,24 @@
 # Yeshwanth Raj Selvaraj
 
-**Software engineer focused on distributed systems, search and ML infrastructure.**
+**I maintain open-source tools for developers and build distributed systems.**
 
-I build open-source developer tools and backend services in Go, Rust, Python, Java and TypeScript. My background is in computer science and engineering with a specialization in cybersecurity. I’m interested in how systems behave when a replica falls behind, a consumer restarts or traffic arrives in bursts.
+I work on the steps between cloning a project and running it reliably. My tools check setup instructions, serve mock APIs and help developers inspect logs locally. I studied computer science and engineering with a specialization in cybersecurity.
 
-[Portfolio](https://yeshwanth-portfolio-nextjs.vercel.app/#projects) · [LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248) · [Credentials](https://www.credly.com/users/yeshwanth-raj-selvaraj)
+[Try eight browser demos](https://yeshwanthrajselvaraj.github.io/mockdock/labs/) · [Portfolio](https://yeshwanth-portfolio-nextjs.vercel.app/#projects) · [LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248) · [Credentials](https://www.credly.com/users/yeshwanth-raj-selvaraj)
+
+## A contributor’s first five minutes
+
+While checking my own projects, I found two READMEs whose clone commands pointed to the wrong repository. One pointed to a project I had already deleted. That’s the problem behind [**README Preflight**](https://github.com/YeshwanthRajSelvaraj/readme-preflight), my MIT-licensed Python CLI.
+
+The checker reads the committed Git tree, so it catches missing files even when they exist on the author’s machine. It also flags filename case mismatches and checks simple GitHub clone commands against the expected repository. It runs offline without executing the commands it reads.
+
+[Download v0.1.0](https://github.com/YeshwanthRajSelvaraj/readme-preflight/releases/tag/v0.1.0) · [Compare a broken example](https://github.com/YeshwanthRajSelvaraj/readme-preflight/blob/main/examples/broken.md) [with the fix](https://github.com/YeshwanthRajSelvaraj/readme-preflight/blob/main/examples/fixed.md) · [Read the tests](https://github.com/YeshwanthRajSelvaraj/readme-preflight/blob/main/test_preflight.py)
+
+**Want to contribute?** A useful next step is handling clone options such as `--depth 1`. Try a failing example and a valid counterpart, then follow the [contribution guide](https://github.com/YeshwanthRajSelvaraj/readme-preflight/blob/main/CONTRIBUTING.md). If a check misses a real problem, [share a minimal example](https://github.com/YeshwanthRajSelvaraj/readme-preflight/issues/new) with private details removed.
 
 ## Open-source developer tools
 
-[**Browse all eight demos**](https://yeshwanthrajselvaraj.github.io/mockdock/labs/) or start with [QueueLab](https://yeshwanthrajselvaraj.github.io/mockdock/queuelab/). Advance one tick during an outage, restore the workers and watch the delayed messages rejoin the queue.
+Start with [QueueLab](https://yeshwanthrajselvaraj.github.io/mockdock/queuelab/). Advance one tick during an outage, restore the workers and watch the delayed messages rejoin the queue.
 
 Project names open the source. Each benchmark links to its methodology and raw results. Times are local medians across three runs for the Go tools and five for the others.
 
@@ -25,15 +35,15 @@ Project names open the source. Each benchmark links to its methodology and raw r
 
 All eight tools are MIT licensed. ZIP links download the source for v0.1.0. EnvCheck through QueueLab each have a separate branch in the MockDock repository.
 
-## Try a replica failure in 30 seconds
+## Distributed systems, search and ML infrastructure
+
+### Try a replica failure in 30 seconds
 
 In [**ShardKV’s browser demo**](https://yeshwanthrajselvaraj.github.io/shardkv/), take one green replica offline. Change the value and press **PUT**. The other two replicas acknowledge the write. Bring the missing replica back and press **GET** to watch the read repair its stale copy.
 
 [Read the Go implementation](https://github.com/YeshwanthRajSelvaraj/shardkv) · [Inspect the failure tests](https://github.com/YeshwanthRajSelvaraj/shardkv/blob/HEAD/smoke.py)
 
-## Distributed systems, search and ML infrastructure
-
-Each project links to its source. The results come from local experiments. Follow a result to see the workload and how to reproduce it.
+### Six systems and their local benchmarks
 
 | Project | Try the demo | Measured result |
 | --- | --- | --- |
@@ -44,7 +54,7 @@ Each project links to its source. The results come from local experiments. Follo
 | [**ModelServe**](https://github.com/YeshwanthRajSelvaraj/modelserve) · Python, FastAPI, ONNX | [Compare batch sizes](https://yeshwanthrajselvaraj.github.io/modelserve/) under steady and bursty traffic. | [962 vs. 504 requests/s](https://github.com/YeshwanthRajSelvaraj/modelserve#benchmark) with batch limits of four and one, respectively, in waves of eight. The ASGI test excludes network time. |
 | [**EdgePilot**](https://github.com/YeshwanthRajSelvaraj/edgepilot) · Go, Python, Kubernetes | [Switch placement policies](https://yeshwanthrajselvaraj.github.io/edgepilot/) to compare cost and latency when a node goes offline. | [18.31 ms median planning time](https://github.com/YeshwanthRajSelvaraj/edgepilot#benchmark) for 1,000 synthetic jobs on 500 nodes, excluding snapshot parsing. |
 
-## When does batching help?
+### When does batching help?
 
 In [ModelServe’s nine local experiments](https://github.com/YeshwanthRajSelvaraj/modelserve/blob/HEAD/docs/results.json), batching nearly doubled throughput for bursts of eight requests. With one request at a time, throughput fell from **666 to 63 requests/s** because the service waited for more inputs. That’s why I test both arrival patterns when choosing a batch size.
 
