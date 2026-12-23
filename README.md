@@ -12,9 +12,16 @@ While checking my own projects, I found two READMEs whose clone commands pointed
 
 The checker reads the committed Git tree, so it catches missing files even when they exist on the author’s machine. It also flags filename case mismatches and checks simple GitHub clone commands against the expected repository. It runs offline without executing the commands it reads.
 
-[Download v0.1.0](https://github.com/YeshwanthRajSelvaraj/readme-preflight/releases/tag/v0.1.0) · [Compare a broken example](https://github.com/YeshwanthRajSelvaraj/readme-preflight/blob/main/examples/broken.md) [with the fix](https://github.com/YeshwanthRajSelvaraj/readme-preflight/blob/main/examples/fixed.md) · [Read the tests](https://github.com/YeshwanthRajSelvaraj/readme-preflight/blob/main/test_preflight.py)
+[Download v0.2.0](https://github.com/YeshwanthRajSelvaraj/readme-preflight/releases/tag/v0.2.0) · [Compare a broken example](https://github.com/YeshwanthRajSelvaraj/readme-preflight/blob/main/examples/broken.md) [with the fix](https://github.com/YeshwanthRajSelvaraj/readme-preflight/blob/main/examples/fixed.md) · [Read the tests](https://github.com/YeshwanthRajSelvaraj/readme-preflight/blob/main/test_preflight.py)
 
-**Want to contribute?** A useful next step is handling clone options such as `--depth 1`. Try a failing example and a valid counterpart, then follow the [contribution guide](https://github.com/YeshwanthRajSelvaraj/readme-preflight/blob/main/CONTRIBUTING.md). If a check misses a real problem, [share a minimal example](https://github.com/YeshwanthRajSelvaraj/readme-preflight/issues/new) with private details removed.
+**Want to contribute?** Version 0.2.0 added checks for clone options such as `--depth 1`. To help cover more Git syntax, try a failing example and a valid counterpart, then follow the [contribution guide](https://github.com/YeshwanthRajSelvaraj/readme-preflight/blob/main/CONTRIBUTING.md). If a check misses a real problem, [share a minimal example](https://github.com/YeshwanthRajSelvaraj/readme-preflight/issues/new) with private details removed.
+
+## Upstream testing and reviews
+
+- [markdown-it-py · Reference rendering](https://github.com/executablebooks/markdown-it-py/pull/539#pullrequestreview-6486600604) — I compared 652 CommonMark examples before and after a proposed fix. The patch removed invalid tags in 77 cases. I reported a remaining whitespace difference in tight lists.
+- [mdit-py-plugins · Word counts](https://github.com/executablebooks/mdit-py-plugins/pull/201#pullrequestreview-6486653870) — I tested a proposed counting rule in two fresh Sphinx builds. The MyST-Parser fixture changed from 57 words to 61. I identified the four tokens responsible and three snapshots affected.
+
+Both reviews used AI assistance. The links include the test conditions and findings.
 
 ## Open-source developer tools
 
