@@ -1,74 +1,74 @@
 # Yeshwanth Raj Selvaraj
 
-**I maintain open-source tools for developers and build distributed systems.**
+**Cloud Security Research Engineer · Distributed & ML Systems · Applied AI & DevSecOps**
 
-I work on the steps between cloning a project and running it reliably. My tools check setup instructions, serve mock APIs and help developers inspect logs locally. I studied computer science and engineering with a specialization in cybersecurity.
+I design and build fault-tolerant distributed systems, cloud security automation, and applied AI infrastructure across **Go, Rust, Python, Java, and Kotlin/Android**. Currently pursuing a B.Tech in Computer Science and Engineering (Cyber Security) at Amrita Vishwa Vidyapeetham, Chennai, with industry experience across cloud security engineering, AWS/EKS infrastructure, and full-stack development.
 
-[Try eight browser demos](https://yeshwanthrajselvaraj.github.io/mockdock/labs/) · [Portfolio](https://yeshwanth-portfolio-nextjs.vercel.app/#projects) · [LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248) · [Credentials](https://www.credly.com/users/yeshwanth-raj-selvaraj)
+[Portfolio](https://yeshwanth-portfolio-nextjs.vercel.app/) &middot; [LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248) &middot; [Credly Badges](https://www.credly.com/users/yeshwanth-raj-selvaraj) &middot; [LeetCode](https://leetcode.com/u/YeshwanthRaj/) &middot; [Browser Labs](https://yeshwanthrajselvaraj.github.io/mockdock/labs/)
 
-## A contributor’s first five minutes
+---
 
-While checking my own projects, I found two READMEs whose clone commands pointed to the wrong repository. One pointed to a project I had already deleted. That’s the problem behind [**README Preflight**](https://github.com/YeshwanthRajSelvaraj/readme-preflight), my MIT-licensed Python CLI.
+## About Me
 
-The checker reads the committed Git tree, so it catches missing files even when they exist on the author’s machine. It also flags filename case mismatches and checks simple GitHub clone commands against the expected repository. It runs offline without executing the commands it reads.
+- **Cloud Security Research Engineer @ Zepto** *(Jun 2026 – Nov 2026)* — Researched Zero Trust and defense-in-depth architectures across AWS & Kubernetes (EKS); enforced **5+ organization-level AWS Service Control Policies (SCPs)**; engineered SentinelOne + Slack hyperautomation for security alert triage; contributed to internal CloudTrail, SCP monitoring, and cloud cost dashboards.
+- **AI & Cloud Services Intern @ VINSINFO** *(Feb 2026 – May 2026)* — Deployed containerized workloads on **AWS EKS & Docker**, enforced least-privilege IAM, security groups, and **AWS WAF**, and built serverless event-driven workflows on **AWS Lambda & API Gateway**.
+- **Software Development Intern @ Goklyn Pvt. Ltd** *(Sep 2025 – Dec 2025)* — Built full-stack applications in **React.js, Node.js, and Python** with Figma-to-code fidelity and automated testing workflows.
+- **IEEE Xplore Published Author** *(ICPC2T 2026, NIT Raipur)* — Engineered an explainable ensemble ML pipeline (**XGBoost + LightGBM + SHAP**) on 2,149 clinical records achieving **95.35% accuracy** and **0.948 ROC-AUC**.
+- **Competitive & Community Impact** — **1st Prize Winner** at Infineon Technologies Hackathon (DSA Track, 40+ participants); **100+ LeetCode** problems solved; Club Coordinator for AMIGOS Game Development Club (2023–2025).
 
-[Download v0.2.0](https://github.com/YeshwanthRajSelvaraj/readme-preflight/releases/tag/v0.2.0) · [Compare a broken example](https://github.com/YeshwanthRajSelvaraj/readme-preflight/blob/main/examples/broken.md) [with the fix](https://github.com/YeshwanthRajSelvaraj/readme-preflight/blob/main/examples/fixed.md) · [Read the tests](https://github.com/YeshwanthRajSelvaraj/readme-preflight/blob/main/test_preflight.py)
+---
 
-**Want to contribute?** Version 0.2.0 added checks for clone options such as `--depth 1`. To help cover more Git syntax, try a failing example and a valid counterpart, then follow the [contribution guide](https://github.com/YeshwanthRajSelvaraj/readme-preflight/blob/main/CONTRIBUTING.md). If a check misses a real problem, [share a minimal example](https://github.com/YeshwanthRajSelvaraj/readme-preflight/issues/new) with private details removed.
+## Flagship Distributed & ML Systems
 
-## Upstream testing and reviews
+Every system includes reproducible benchmarks, failure-injection tests, and an interactive browser lab.
 
-- [markdown-it-py · Reference rendering](https://github.com/executablebooks/markdown-it-py/pull/539#pullrequestreview-6486600604) — I compared 652 CommonMark examples before and after a proposed fix. The patch removed invalid tags in 77 cases. I reported a remaining whitespace difference in tight lists.
-- [mdit-py-plugins · Word counts](https://github.com/executablebooks/mdit-py-plugins/pull/201#pullrequestreview-6486653870) — I tested a proposed counting rule in two fresh Sphinx builds. The MyST-Parser fixture changed from 57 words to 61. I identified the four tokens responsible and three snapshots affected.
+| System | Stack | Interactive Lab | Measured Benchmark |
+|---|---|---|---|
+| [**ShardKV**](https://github.com/YeshwanthRajSelvaraj/shardkv) | Go · gRPC · WebAssembly | [Replica Failure Lab](https://yeshwanthrajselvaraj.github.io/shardkv/) | **7.87 µs** median replicated write across three in-memory runs (excluding network/disk). |
+| [**StreamForge**](https://github.com/YeshwanthRajSelvaraj/streamforge) | Java · Kafka · Redis | [Crash Recovery Lab](https://yeshwanthrajselvaraj.github.io/streamforge/) | **1,000 updates from 1,008 deliveries** — replay-safe Redis counters skipped all 8 duplicates. |
+| [**VectorCore**](https://github.com/YeshwanthRajSelvaraj/vectorcore) | Rust · WebAssembly | [HNSW Beam Lab](https://yeshwanthrajselvaraj.github.io/vectorcore/) | **94.5% recall@10** across 200 queries on 10,000 vectors (**222 µs** vs 672 µs exact scan). |
+| [**Feed Ranker**](https://github.com/YeshwanthRajSelvaraj/feed-ranker) | Rust | [Ranking Weights Lab](https://yeshwanthrajselvaraj.github.io/feed-ranker/) | **183 ms** median CLI runtime over 30 runs (50,000 synthetic posts, 23,344 scored candidates). |
+| [**ModelServe**](https://github.com/YeshwanthRajSelvaraj/modelserve) | Python · FastAPI · ONNX | [Microbatching Lab](https://yeshwanthrajselvaraj.github.io/modelserve/) | **962 vs 504 req/s** with batch limits 4 vs 1 under burst waves (ASGI test, excluding network). |
+| [**EdgePilot**](https://github.com/YeshwanthRajSelvaraj/edgepilot) | Go · Python · Kubernetes | [Placement Simulator](https://yeshwanthrajselvaraj.github.io/edgepilot/) | **18.31 ms** median planning time for 1,000 jobs across 500 nodes (43% modeled cost reduction). |
 
-Both reviews used AI assistance. The links include the test conditions and findings.
+---
 
-## Open-source developer tools
+## Security, AI Research & Systems Engineering
 
-Start with [QueueLab](https://yeshwanthrajselvaraj.github.io/mockdock/queuelab/). Advance one tick during an outage, restore the workers and watch the delayed messages rejoin the queue.
+- [**Cloud IAM Forensics Framework**](https://github.com/YeshwanthRajSelvaraj/cloud-iam-forensics-framework-cyberforensic) *(Python · Flask · NetworkX · Scikit-learn)* — Multi-cloud IAM threat detection and privilege-escalation graph analytics mapped to MITRE ATT&CK across AWS CloudTrail, Azure, and GCP audit logs.
+- [**LexiCore Compiler**](https://github.com/YeshwanthRajSelvaraj/lexicore-compiler-atcd) *(C++ · Interactive Pipeline)* — End-to-end compiler dashboard visualizing lexical analysis, AST, TAC, optimization, assembly, and DFA/NFA transitions.
+- [**AgroVision AI**](https://github.com/YeshwanthRajSelvaraj/AgroVision-AI) *(Android · TensorFlow Lite)* — Offline edge-AI crop disease classifier across 39 classes with confidence scoring and treatment guidance.
+- [**VERITY Agentic Commerce**](https://github.com/YeshwanthRajSelvaraj/VERITY-Agentic-Commerce-Razorpay) — Bounded autonomous commerce workflow engineered on Razorpay rails.
+- [**Automated Job Search AI Agent**](https://github.com/YeshwanthRajSelvaraj/Automated-Job-Search-AI-Agent) *(Python · Playwright · Streamlit)* — Automated resume parsing, role-suitability scoring, and job discovery pipeline.
+- [**Virtual Interview Proctor**](https://github.com/YeshwanthRajSelvaraj/Virtual-Interview-Proctor) *(Python · Computer Vision)* — Privacy-preserving remote proctoring with behavioral anomaly detection and audit reporting.
 
-Project names open the source. Each benchmark links to its methodology and raw results. Times are local medians across three runs for the Go tools and five for the others.
+---
 
-| Project | What it does | Benchmark | Try it |
-| --- | --- | --- | --- |
-| [**MockDock**](https://github.com/YeshwanthRajSelvaraj/mockdock)<br>Go · WebAssembly | Serve mock responses from OpenAPI examples. | [235 ns](https://github.com/YeshwanthRajSelvaraj/mockdock#benchmarks) for one lookup in a two-route table, excluding HTTP | [Demo](https://yeshwanthrajselvaraj.github.io/mockdock/) · [ZIP](https://github.com/YeshwanthRajSelvaraj/mockdock/archive/refs/tags/v0.1.0.zip) · [Release](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/v0.1.0) |
-| [**LogLens**](https://github.com/YeshwanthRajSelvaraj/loglens)<br>Rust · WebAssembly | Search logs locally and compare error counts. | [43.1 ms](https://github.com/YeshwanthRajSelvaraj/loglens#benchmarks) for 200,000 in-memory lines with 50,000 matches | [Demo](https://yeshwanthrajselvaraj.github.io/loglens/) · [ZIP](https://github.com/YeshwanthRajSelvaraj/loglens/archive/refs/tags/v0.1.0.zip) · [Release](https://github.com/YeshwanthRajSelvaraj/loglens/releases/tag/v0.1.0) |
-| [**EnvCheck**](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/envcheck)<br>Go · WebAssembly | Catch missing or empty configuration keys before deployment. | [6.88 ms](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/envcheck#benchmarks) to parse and compare two 1,000-key inputs | [Demo](https://yeshwanthrajselvaraj.github.io/mockdock/envcheck/) · [ZIP](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/download/envcheck-v0.1.0/envcheck-v0.1.0.zip) · [Release](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/envcheck-v0.1.0) |
-| [**QueryScope**](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/queryscope)<br>Python · React | Spot row-estimate errors in PostgreSQL execution plans. | [933 ms](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/queryscope#benchmarks) for 100 passes over a 1,000-node plan in Python | [Demo](https://yeshwanthrajselvaraj.github.io/mockdock/queryscope/) · [ZIP](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/download/queryscope-v0.1.0/queryscope-v0.1.0.zip) · [Release](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/queryscope-v0.1.0) |
-| [**FileTwin**](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/filetwin)<br>Rust | Find byte-identical files without deleting anything. | [45.5 ms](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/filetwin#benchmarks) to scan 200 files and identify 100 duplicate pairs | [Demo](https://yeshwanthrajselvaraj.github.io/mockdock/filetwin/) · [ZIP](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/download/filetwin-v0.1.0/filetwin-v0.1.0.zip) · [Release](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/filetwin-v0.1.0) |
-| [**StatusLite**](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/statuslite)<br>Go · SQLite | Monitor HTTP uptime across restarts. The demo simulates an outage. | [528 µs](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/statuslite#benchmarks) to summarize 100 in-memory SQLite records | [Demo](https://yeshwanthrajselvaraj.github.io/mockdock/statuslite/) · [ZIP](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/download/statuslite-v0.1.0/statuslite-v0.1.0.zip) · [Release](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/statuslite-v0.1.0) |
-| [**DataClean**](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/dataclean)<br>Python · DuckDB | Validate CSV rows, trim spaces and remove duplicates. | [629 ms](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/dataclean#benchmarks) to read 100,000 rows and write 50,000 unique rows | [Demo](https://yeshwanthrajselvaraj.github.io/mockdock/dataclean/) · [ZIP](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/download/dataclean-v0.1.0/dataclean-v0.1.0.zip) · [Release](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/dataclean-v0.1.0) |
-| [**QueueLab**](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/queuelab)<br>TypeScript | Simulate worker failures, retries and dead letters. | [45.9 ms](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/queuelab#benchmarks) to simulate 100,000 deliveries and 20,000 retries | [Demo](https://yeshwanthrajselvaraj.github.io/mockdock/queuelab/) · [ZIP](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/download/queuelab-v0.1.0/queuelab-v0.1.0.zip) · [Release](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/queuelab-v0.1.0) |
+## Open-Source Developer Tools & Upstream Reviews
 
-All eight tools are MIT licensed. ZIP links download the source for v0.1.0. EnvCheck through QueueLab each have a separate branch in the MockDock repository.
+| Tool | What it does | Benchmark / Scope | Links |
+|---|---|---|---|
+| [**README Preflight**](https://github.com/YeshwanthRajSelvaraj/readme-preflight) | Offline Python CLI checking README links, filename case, and clone commands against the committed Git tree. | Verified offline without executing shell commands. | [v0.2.0](https://github.com/YeshwanthRajSelvaraj/readme-preflight/releases/tag/v0.2.0) &middot; [Tests](https://github.com/YeshwanthRajSelvaraj/readme-preflight/blob/main/test_preflight.py) |
+| [**MockDock**](https://github.com/YeshwanthRajSelvaraj/mockdock) | Serve OpenAPI 3 mock responses with a Go WebAssembly request playground. | **235 ns** lookup in a two-route table (excluding HTTP). | [Demo](https://yeshwanthrajselvaraj.github.io/mockdock/) &middot; [v0.1.0](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/v0.1.0) |
+| [**LogLens**](https://github.com/YeshwanthRajSelvaraj/loglens) | Local log search CLI and WebAssembly viewer in Rust. | **43.1 ms** across 200,000 in-memory lines (50,000 matches). | [Demo](https://yeshwanthrajselvaraj.github.io/loglens/) &middot; [v0.1.0](https://github.com/YeshwanthRajSelvaraj/loglens/releases/tag/v0.1.0) |
+| [**EnvCheck**](https://github.com/YeshwanthRajSelvaraj/mockdock/tree/envcheck) | Validate required environment keys before deployment. | **6.88 ms** preflight configuration scan. | [Demo](https://yeshwanthrajselvaraj.github.io/mockdock/envcheck/) |
 
-## Distributed systems, search and ML infrastructure
+**Upstream Open-Source Reviews**
+- [markdown-it-py · Reference rendering](https://github.com/executablebooks/markdown-it-py/pull/539#pullrequestreview-6486600604) — Diffed 652 CommonMark specs (77 fixed, 1 tight-list whitespace edge case flagged).
+- [mdit-py-plugins · Word counts](https://github.com/executablebooks/mdit-py-plugins/pull/201#pullrequestreview-6486653870) — Verified Sphinx/MyST-Parser token deltas (57 → 61 words) across 3 snapshots.
 
-### Try a replica failure in 30 seconds
+---
 
-In [**ShardKV’s browser demo**](https://yeshwanthrajselvaraj.github.io/shardkv/), take one green replica offline. Change the value and press **PUT**. The other two replicas acknowledge the write. Bring the missing replica back and press **GET** to watch the read repair its stale copy.
+## Technical Stack & Certifications
 
-[Read the Go implementation](https://github.com/YeshwanthRajSelvaraj/shardkv) · [Inspect the failure tests](https://github.com/YeshwanthRajSelvaraj/shardkv/blob/HEAD/smoke.py)
+| Domain | Technologies & Credentials |
+|---|---|
+| **Languages** | Python, Go, Rust, Java, Kotlin, C++, JavaScript/TypeScript, SQL |
+| **Cloud & DevSecOps** | AWS (IAM, SCPs, EKS, EC2, Lambda, API Gateway, VPC, WAF, CloudTrail), Docker, Kubernetes, Terraform, CI/CD, Zero Trust |
+| **Security & Forensics** | VAPT, MITRE ATT&CK, eBPF, OWASP ZAP, Nuclei, Metasploit, Burp Suite, Wireshark, Gitleaks, Network & EXIF Forensics |
+| **AI / ML & Data** | PyTorch, TensorFlow/TFLite, ONNX Runtime, XGBoost, LightGBM, SHAP, LangChain, FAISS, GNNs/HGT, Kafka, Redis, PostgreSQL |
+| **Certifications** | **AWS Certified Cloud Practitioner (CLF-C02)** &middot; **eJPT (INE Security)** &middot; **OCI Architect Associate, Networking & GenAI Professional** &middot; **NPTEL Cloud Computing (Elite)** &middot; **Cisco & Palo Alto Security** |
 
-### Six systems and their local benchmarks
+---
 
-| Project | Try the demo | Measured result |
-| --- | --- | --- |
-| [**ShardKV**](https://github.com/YeshwanthRajSelvaraj/shardkv) · Go, gRPC | [Lose a replica](https://yeshwanthrajselvaraj.github.io/shardkv/) and test when writes can still succeed. | [7.87 µs per replicated write](https://github.com/YeshwanthRajSelvaraj/shardkv#benchmarks), median of three in-memory runs excluding network and disk. |
-| [**StreamForge**](https://github.com/YeshwanthRajSelvaraj/streamforge) · Java, Kafka, Redis | [Replay a consumer crash](https://yeshwanthrajselvaraj.github.io/streamforge/) between a Redis update and a Kafka offset commit. | [1,000 updates from 1,008 deliveries](https://github.com/YeshwanthRajSelvaraj/streamforge#recovery-test-and-benchmark). The worker skipped all eight duplicates. |
-| [**VectorCore**](https://github.com/YeshwanthRajSelvaraj/vectorcore) · Rust, WebAssembly | [Widen the search beam](https://yeshwanthrajselvaraj.github.io/vectorcore/) and see which neighbors the graph misses. | [94.5% recall@10](https://github.com/YeshwanthRajSelvaraj/vectorcore#measurements) across 200 queries on 10,000 synthetic vectors. Median search took 222 µs versus 672 µs for an exact scan. |
-| [**Feed Ranker**](https://github.com/YeshwanthRajSelvaraj/feed-ranker) · Rust | [Change the ranking weights](https://yeshwanthrajselvaraj.github.io/feed-ranker/) and inspect why two posts swap places. | [183 ms median CLI runtime](https://github.com/YeshwanthRajSelvaraj/feed-ranker#benchmarks) over 30 runs, including generation of 50,000 posts and scoring of 23,344 candidates. |
-| [**ModelServe**](https://github.com/YeshwanthRajSelvaraj/modelserve) · Python, FastAPI, ONNX | [Compare batch sizes](https://yeshwanthrajselvaraj.github.io/modelserve/) under steady and bursty traffic. | [962 vs. 504 requests/s](https://github.com/YeshwanthRajSelvaraj/modelserve#benchmark) with batch limits of four and one, respectively, in waves of eight. The ASGI test excludes network time. |
-| [**EdgePilot**](https://github.com/YeshwanthRajSelvaraj/edgepilot) · Go, Python, Kubernetes | [Switch placement policies](https://yeshwanthrajselvaraj.github.io/edgepilot/) to compare cost and latency when a node goes offline. | [18.31 ms median planning time](https://github.com/YeshwanthRajSelvaraj/edgepilot#benchmark) for 1,000 synthetic jobs on 500 nodes, excluding snapshot parsing. |
-
-### When does batching help?
-
-In [ModelServe’s nine local experiments](https://github.com/YeshwanthRajSelvaraj/modelserve/blob/HEAD/docs/results.json), batching nearly doubled throughput for bursts of eight requests. With one request at a time, throughput fell from **666 to 63 requests/s** because the service waited for more inputs. That’s why I test both arrival patterns when choosing a batch size.
-
-## More of my work
-
-- [LexiCore](https://github.com/YeshwanthRajSelvaraj/lexicore-compiler-atcd) — Trace a program from parsing through optimization to assembly in a C++ compiler.
-- [AgroVision AI](https://github.com/YeshwanthRajSelvaraj/AgroVision-AI) — Classify leaf images offline on Android across 39 crop and disease classes with TensorFlow Lite.
-- [Cloud IAM Forensics](https://github.com/YeshwanthRajSelvaraj/cloud-iam-forensics-framework-cyberforensic) — Explore identities, permissions and activity timelines from cloud access logs.
-
-I’m interested in backend, infrastructure and applied ML engineering roles. [Connect with me on LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248).
+Open to **Cloud Security, Backend/Distributed Systems, DevSecOps, and Applied AI Engineering** roles. [Connect on LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248).
