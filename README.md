@@ -2,7 +2,7 @@
 
 **Ex-Zepto Cloud Security Research Engineer · Distributed & ML Systems · Applied AI & AppSec**
 
-I build fault-tolerant distributed systems, cloud security automation, and applied ML pipelines across **Go, Rust, Python, Java, C++, and Kotlin/Android**. Currently in the 8th semester of B.Tech CSE (Cyber Security) at Amrita Vishwa Vidyapeetham, Chennai.
+I build fault-tolerant distributed systems, cloud security automation, and applied ML pipelines across **Go, Rust, Python, Java, C++, and Kotlin/Android**. Currently a final-year (8th semester) B.Tech CSE (Cyber Security) student at Amrita Vishwa Vidyapeetham, Chennai.
 
 [Portfolio](https://yeshwanth-portfolio-nextjs.vercel.app/) &middot; [LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248) &middot; [Credly](https://www.credly.com/users/yeshwanth-raj-selvaraj) &middot; [LeetCode](https://leetcode.com/u/YeshwanthRaj/) &middot; [Interactive Browser Labs](https://yeshwanthrajselvaraj.github.io/mockdock/labs/)
 
@@ -10,13 +10,13 @@ I build fault-tolerant distributed systems, cloud security automation, and appli
 
 ## Experience & Research
 
-- **Cloud Security Research Engineer — Zepto** *(Ex-Zepto · Jun 2026 – Aug 2026 · Bengaluru)*
+- **Cloud Security Research Engineer, Zepto** *(Ex-Zepto · Jun 2026 – Aug 2026 · Bengaluru)*
   - Evaluated Zero Trust and defense-in-depth architectures across AWS, Kubernetes (EKS), IAM, VPC, and WAF controls.
   - Authored and enforced **5+ organization-level AWS Service Control Policies (SCPs)** to block high-risk API actions and establish preventive cloud guardrails.
   - Built **SentinelOne + Slack hyperautomation** bots for automated alert triage, false-positive reduction, and CloudTrail/SCP/cost posture telemetry.
-- **AI & Cloud Services Intern — VINSINFO** *(Feb 2026 – May 2026 · Chennai)*
+- **AI & Cloud Services Intern, VINSINFO** *(Feb 2026 – May 2026 · Chennai)*
   - Deployed containerized workloads on **AWS EKS and Docker**, enforced least-privilege IAM, security groups, and **AWS WAF**, and implemented event-driven **AWS Lambda + API Gateway** pipelines.
-- **Software Development Intern — Goklyn Pvt. Ltd** *(Sep 2025 – Dec 2025)*
+- **Software Development Intern, Goklyn Pvt. Ltd** *(Sep 2025 – Dec 2025)*
   - Built full-stack applications in **React.js, Node.js, JavaScript, and Python** with Figma-to-code component fidelity and GitHub CI/CD workflows.
 - **IEEE Xplore Publication** *(ICPC2T 2026, NIT Raipur)*
   - Designed an interpretable **XGBoost + LightGBM** ensemble on 2,149 clinical records (35 features), achieving **95.35% accuracy** and **0.948 ROC-AUC** with **SHAP** feature attribution (MMSE, ADL, Functional Assessment).
@@ -28,7 +28,7 @@ I build fault-tolerant distributed systems, cloud security automation, and appli
 | System | Stack | Architecture & Failure Model | Measured Benchmark |
 |---|---|---|---|
 | [**ShardKV**](https://github.com/YeshwanthRajSelvaraj/shardkv) | Go · gRPC · WebAssembly | Consistent hashing ring, gRPC replication, quorum reads/writes, and hinted handoff ([Lab](https://yeshwanthrajselvaraj.github.io/shardkv/)). | **7.87 µs** median replicated write (3 in-memory runs, excluding network/disk). |
-| [**StreamForge**](https://github.com/YeshwanthRajSelvaraj/streamforge) | Java · Kafka · Redis | At-least-once Kafka consumer with idempotent Redis offset deduplication ([Lab](https://yeshwanthrajselvaraj.github.io/streamforge/)). | **1,000 state updates from 1,008 deliveries** — 8 crash-replayed duplicates skipped. |
+| [**StreamForge**](https://github.com/YeshwanthRajSelvaraj/streamforge) | Java · Kafka · Redis | At-least-once Kafka consumer with idempotent Redis offset deduplication ([Lab](https://yeshwanthrajselvaraj.github.io/streamforge/)). | **1,000 state updates from 1,008 deliveries** (8 crash-replayed duplicates skipped). |
 | [**VectorCore**](https://github.com/YeshwanthRajSelvaraj/vectorcore) | Rust · WebAssembly | Hierarchical Navigable Small World (HNSW) graph index vs exact brute-force oracle ([Lab](https://yeshwanthrajselvaraj.github.io/vectorcore/)). | **94.5% recall@10** on 10K vectors (**222 µs** median vs 672 µs exact scan). |
 | [**Feed Ranker**](https://github.com/YeshwanthRajSelvaraj/feed-ranker) | Rust | Two-pass retrieval and configurable linear-weighted scoring pipeline ([Lab](https://yeshwanthrajselvaraj.github.io/feed-ranker/)). | **183 ms** median CLI runtime over 30 runs (50K posts, 23,344 scored candidates). |
 | [**ModelServe**](https://github.com/YeshwanthRajSelvaraj/modelserve) | Python · FastAPI · ONNX | Dynamic microbatching scheduler with bounded queue backpressure ([Lab](https://yeshwanthrajselvaraj.github.io/modelserve/)). | **962 vs 504 req/s** (batch=4 vs batch=1 under 8-request bursts, ASGI test). |
@@ -38,12 +38,12 @@ I build fault-tolerant distributed systems, cloud security automation, and appli
 
 ## Security, Forensics & Applied AI Systems
 
-- [**Autonomous VAPT Digital Twin**](https://github.com/YeshwanthRajSelvaraj/autonomous-vapt-digital-twin) *(Python · FastAPI · OWASP ZAP · Nuclei · Metasploit · DQN · K8s · ELK)* — Production-safe digital-twin VAPT platform using DQN reinforcement learning for multi-stage attack-path discovery and exploit validation.
-- [**Cloud IAM Forensics Framework**](https://github.com/YeshwanthRajSelvaraj/cloud-iam-forensics-framework-cyberforensic) *(Python · Flask · NetworkX · Scikit-learn)* — Cross-cloud (AWS CloudTrail, Azure, GCP) identity graph analytics and ML threat classification mapped to MITRE ATT&CK.
-- [**GIN-GCN-Transformer Malware Classifier**](https://github.com/YeshwanthRajSelvaraj/gin-gcn-transformer-malware-classifier) *(PyTorch · PyTorch Geometric · Speakeasy)* — Temporal API-call graph classification trained on a 58,000-sample Windows malware/benign dataset.
-- [**LexiCore Compiler**](https://github.com/YeshwanthRajSelvaraj/lexicore-compiler-atcd) *(C++ · Interactive Dashboard)* — Full compilation pipeline visualizer from lexical tokens and DFA/NFA to AST, TAC, optimization, and assembly.
-- [**AgroVision AI**](https://github.com/YeshwanthRajSelvaraj/AgroVision-AI) *(Android · TensorFlow Lite)* — On-device crop disease inference across 39 classes with confidence thresholding and scan history.
-- [**Automated Job Search AI Agent**](https://github.com/YeshwanthRajSelvaraj/Automated-Job-Search-AI-Agent) *(Python · Playwright · LangChain · Streamlit)* — Automated resume parsing, skill matching, and portal scraping pipeline.
+- [**Autonomous VAPT Digital Twin**](https://github.com/YeshwanthRajSelvaraj/autonomous-vapt-digital-twin) *(Python · FastAPI · OWASP ZAP · Nuclei · Metasploit · DQN · K8s · ELK)*: Production-safe digital-twin VAPT platform using DQN reinforcement learning for multi-stage attack-path discovery and exploit validation.
+- [**Cloud IAM Forensics Framework**](https://github.com/YeshwanthRajSelvaraj/cloud-iam-forensics-framework-cyberforensic) *(Python · Flask · NetworkX · Scikit-learn)*: Cross-cloud (AWS CloudTrail, Azure, GCP) identity graph analytics and ML threat classification mapped to MITRE ATT&CK.
+- [**GIN-GCN-Transformer Malware Classifier**](https://github.com/YeshwanthRajSelvaraj/gin-gcn-transformer-malware-classifier) *(PyTorch · PyTorch Geometric · Speakeasy)*: Temporal API-call graph classification trained on a 58,000-sample Windows malware/benign dataset.
+- [**LexiCore Compiler**](https://github.com/YeshwanthRajSelvaraj/lexicore-compiler-atcd) *(C++ · Interactive Dashboard)*: Full compilation pipeline visualizer from lexical tokens and DFA/NFA to AST, TAC, optimization, and assembly.
+- [**AgroVision AI**](https://github.com/YeshwanthRajSelvaraj/AgroVision-AI) *(Android · TensorFlow Lite)*: On-device crop disease inference across 39 classes with confidence thresholding and scan history.
+- [**Automated Job Search AI Agent**](https://github.com/YeshwanthRajSelvaraj/Automated-Job-Search-AI-Agent) *(Python · Playwright · LangChain · Streamlit)*: Automated resume parsing, skill matching, and portal scraping pipeline.
 
 ---
 
