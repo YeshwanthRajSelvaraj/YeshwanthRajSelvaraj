@@ -10,7 +10,7 @@ I build fault-tolerant distributed systems, cloud security automation, and appli
 
 ## Experience & Research
 
-- **Cloud Security Research Engineer, Zepto** *(Ex-Zepto · Jun 2026 – Aug 2026 · Bengaluru)*
+- **Cloud Security Research Engineer, Zepto** *(Ex-Zepto · Jun 2026 – Nov 2026 · Bengaluru)*
   - Evaluated Zero Trust and defense-in-depth architectures across AWS, Kubernetes (EKS), IAM, VPC, and WAF controls.
   - Authored and enforced **5+ organization-level AWS Service Control Policies (SCPs)** to block high-risk API actions and establish preventive cloud guardrails.
   - Built **SentinelOne + Slack hyperautomation** bots for automated alert triage, false-positive reduction, and CloudTrail/SCP/cost posture telemetry.
