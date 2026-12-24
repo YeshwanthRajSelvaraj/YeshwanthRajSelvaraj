@@ -85,7 +85,7 @@ I build fault-tolerant distributed systems, cloud security automation, and appli
 
 ---
 
-## 💻 Tech Stack:
+## Tech Stack:
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
@@ -134,7 +134,7 @@ I build fault-tolerant distributed systems, cloud security automation, and appli
 
 ---
 
-## 📊 GitHub Stats:
+## GitHub Stats:
 
 ![](https://github-readme-stats.vercel.app/api?username=YeshwanthRajSelvaraj&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
 
