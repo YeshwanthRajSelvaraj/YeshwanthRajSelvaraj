@@ -38,6 +38,7 @@ I build fault-tolerant distributed systems, cloud security automation, and appli
 
 ## Security, Forensics & Applied AI Systems
 
+- [**Security Write-ups (Beyond Scope)**](https://github.com/YeshwanthRajSelvaraj/security-writeups) *(Markdown · GitHub Actions)*: Public showcase of vendor-neutral defensive security guides (multi-tenant auth, SSRF defense, internal gRPC, Android WebView hardening, evidence hygiene) and auto-indexed cleared disclosures.
 - [**Autonomous VAPT Digital Twin**](https://github.com/YeshwanthRajSelvaraj/autonomous-vapt-digital-twin) *(Python · FastAPI · OWASP ZAP · Nuclei · Metasploit · DQN · K8s · ELK)*: Production-safe digital-twin VAPT platform using DQN reinforcement learning for multi-stage attack-path discovery and exploit validation.
 - [**Cloud IAM Forensics Framework**](https://github.com/YeshwanthRajSelvaraj/cloud-iam-forensics-framework-cyberforensic) *(Python · Flask · NetworkX · Scikit-learn)*: Cross-cloud (AWS CloudTrail, Azure, GCP) identity graph analytics and ML threat classification mapped to MITRE ATT&CK.
 - [**GIN-GCN-Transformer Malware Classifier**](https://github.com/YeshwanthRajSelvaraj/gin-gcn-transformer-malware-classifier) *(PyTorch · PyTorch Geometric · Speakeasy)*: Temporal API-call graph classification trained on a 58,000-sample Windows malware/benign dataset.
@@ -51,6 +52,7 @@ I build fault-tolerant distributed systems, cloud security automation, and appli
 
 | Tool | Engineering Focus | Measured Metric | Links |
 |---|---|---|---|
+| [**Headroom**](https://github.com/YeshwanthRajSelvaraj/headroom) | Zero-dependency CPU, RAM, DNS, and storage optimizer CLI + standalone Windows executable. | Real-time working-set trim, High Performance plan, verified folder relocation. | [v0.2.1](https://github.com/YeshwanthRajSelvaraj/headroom/releases/tag/v0.2.1) &middot; [Tests](https://github.com/YeshwanthRajSelvaraj/headroom/blob/main/tests/test_headroom.py) |
 | [**README Preflight**](https://github.com/YeshwanthRajSelvaraj/readme-preflight) | Offline Git-tree validator catching broken relative links, case mismatches, and invalid clone URLs. | Zero shell execution; inspects committed Git tree directly. | [v0.2.0](https://github.com/YeshwanthRajSelvaraj/readme-preflight/releases/tag/v0.2.0) &middot; [Tests](https://github.com/YeshwanthRajSelvaraj/readme-preflight/blob/main/test_preflight.py) |
 | [**MockDock**](https://github.com/YeshwanthRajSelvaraj/mockdock) | OpenAPI 3 mock server with Go WebAssembly request playground. | **235 ns** route lookup (excluding HTTP). | [Demo](https://yeshwanthrajselvaraj.github.io/mockdock/) &middot; [v0.1.0](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/v0.1.0) |
 | [**LogLens**](https://github.com/YeshwanthRajSelvaraj/loglens) | Streaming Rust log search CLI and WebAssembly viewer. | **43.1 ms** across 200K lines (50K matches). | [Demo](https://yeshwanthrajselvaraj.github.io/loglens/) &middot; [v0.1.0](https://github.com/YeshwanthRajSelvaraj/loglens/releases/tag/v0.1.0) |
