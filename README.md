@@ -4,7 +4,7 @@
 
 I build fault-tolerant distributed systems, cloud security automation, and applied ML pipelines across **Go, Rust, Python, Java, C++, and Kotlin/Android**. Currently a final-year (8th semester) B.Tech CSE (Cyber Security) student at Amrita Vishwa Vidyapeetham, Chennai.
 
-[Portfolio](https://yeshwanth-portfolio-nextjs.vercel.app/) &middot; [LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248) &middot; [Credly](https://www.credly.com/users/yeshwanth-raj-selvaraj) &middot; [LeetCode](https://leetcode.com/u/YeshwanthRaj/) &middot; [Interactive Browser Labs](https://yeshwanthrajselvaraj.github.io/mockdock/labs/)
+[Portfolio](https://yeshwanthrajs.is-a.dev/) &middot; [LinkedIn](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248) &middot; [Credly](https://www.credly.com/users/yeshwanth-raj-selvaraj) &middot; [LeetCode](https://leetcode.com/u/YeshwanthRaj/) &middot; [Interactive Browser Labs](https://yeshwanthrajselvaraj.github.io/mockdock/labs/)
 
 ---
 
@@ -78,7 +78,7 @@ I build fault-tolerant distributed systems, cloud security automation, and appli
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/yeshwanth-raj-selvaraj-153796248)
 [![X](https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white&style=for-the-badge)](https://x.com/whoamiYesh)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?logo=vercel&logoColor=white&style=for-the-badge)](https://yeshwanth-portfolio-nextjs.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?logo=vercel&logoColor=white&style=for-the-badge)](https://yeshwanthrajs.is-a.dev/)
 [![Credly](https://img.shields.io/badge/Credly-%23FF6B00.svg?logo=credly&logoColor=white&style=for-the-badge)](https://www.credly.com/users/yeshwanth-raj-selvaraj)
 [![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=%23d16c06)](https://leetcode.com/u/YeshwanthRaj/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yeshselva1@gmail.com)
